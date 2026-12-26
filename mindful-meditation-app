@@ -1,0 +1,86 @@
+import time
+import random
+quotes = [
+    "Peace comes from within.",
+    "Breathe in calm, breathe out stress.",
+    "Be present in the moment.",
+    "Take a deep breath and relax.",
+    "Every moment is a fresh beginning."
+]
+def breathing_exercise():
+    print("\nStart your breathing exercise!")
+    print("Breathe in...")
+    time.sleep(2)
+    print("Breathe out...")
+    time.sleep(2)
+    print("Great! You completed the exercise.")
+def meditation():
+    print("\nMeditation started!")
+    print("Sit comfortably and relax.")
+    print("Close your eyes and focus on your breathing.")
+    time.sleep(3)
+    print("Meditation completed. Well done!")
+def mindfulness_quote():
+    print("\nYour Daily Mindfulness Quote:")
+    print(random.choice(quotes))
+while True:
+    print("\n--- MEDITATION AND MINDFULNESS APP ---")
+    print("1. Breathing Exercise")
+    print("2. Meditation")
+    print("3. Daily Mindfulness Quote")
+    print("4. Exit")
+    choice = input("Enter your choice: ")
+    if choice == "1":
+        breathing_exercise()
+    elif choice == "2":
+        meditation()
+    elif choice == "3":
+        mindfulness_quote()
+    elif choice == "4":
+        print("Thank you! Stay calm and peaceful.")
+        break
+    else:
+        print("Invalid choice! Try again.")
+
+OUTPUT:
+--- MEDITATION AND MINDFULNESS APP ---
+1. Breathing Exercise
+2. Meditation
+3. Daily Mindfulness Quote
+4. Exit
+Enter your choice: 1
+
+Start your breathing exercise!
+Breathe in...
+Breathe out...
+Great! You completed the exercise.
+
+--- MEDITATION AND MINDFULNESS APP ---
+1. Breathing Exercise
+2. Meditation
+3. Daily Mindfulness Quote
+4. Exit
+Enter your choice: 2
+
+Meditation started!
+Sit comfortably and relax.
+Close your eyes and focus on your breathing.
+Meditation completed. Well done!
+
+--- MEDITATION AND MINDFULNESS APP ---
+1. Breathing Exercise
+2. Meditation
+3. Daily Mindfulness Quote
+4. Exit
+Enter your choice: 3
+
+Your Daily Mindfulness Quote:
+Be present in the moment.
+
+--- MEDITATION AND MINDFULNESS APP ---
+1. Breathing Exercise
+2. Meditation
+3. Daily Mindfulness Quote
+4. Exit
+Enter your choice: 4
+Thank you! Stay calm and peaceful.
